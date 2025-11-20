@@ -1,0 +1,9 @@
+MainActiviry делал Чипизубов
+AndroidMAnifest делал Чипизубов 
+Type делал Спиридонов
+Theme делал Спиридонов
+String делал Спиридонов
+Hero делал Чипизубов
+HeroReposotory делал Чипизубов
+Color делал Спиридонов
+Shape делал Спиридонов
